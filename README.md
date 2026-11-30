@@ -10,7 +10,7 @@ Construyo aplicaciones de extremo a extremo: modelo de datos, API, interfaz y de
 
 ---
 
-### 🚆 Proyecto destacado: [Magikrail](https://github.com/BryantMagik/magikrail)
+### 🚆 Proyecto destacado: Magikrail
 
 Mapa en directo de unos 450 trenes de Renfe circulando por su vía real, coloreados según su retraso, con los indicadores de puntualidad de toda la red.
 
