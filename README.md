@@ -4,7 +4,7 @@
 
 Construyo aplicaciones de extremo a extremo: modelo de datos, API, interfaz y despliegue. Ahora mismo desarrollo una plataforma geoespacial que pinta datos sociodemográficos del INE sobre mapa con MapLibre, deck.gl y teselas vectoriales en PostGIS.
 
-🌐 [Portfolio](https://porfolio-steel-eight.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/brysed/) · 📫 bryanedwardse@gmail.com
+🌐 [Portfolio]([https://porfolio-steel-eight.vercel.app/](https://bryanedward.es/)) · 💼 [LinkedIn](https://www.linkedin.com/in/brysed/) · 📫 bryanedwardse@gmail.com
 
 *Full-stack developer based in Madrid (Spain), open to remote roles. React · TypeScript · FastAPI · PostgreSQL/PostGIS.*
 
